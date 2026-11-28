@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Startup Strategy Advisor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar no-print">
+      <div class="brand-block">
+        <span class="eyebrow">Multi-Agent Strategy Engine</span>
+        <h1>AI Startup Strategy Advisor</h1>
+      </div>
+      <div class="status-group">
+        <span id="apiStatusBadge" class="status-pill">Checking API...</span>
+        <button id="printReportBtn" class="btn btn-secondary" type="button" disabled>
+          Download PDF Report
+        </button>
+      </div>
+    </header>
+
+    <div class="print-only-header">
+      <p class="print-eyebrow">AI Startup Strategy Advisor — Executive Strategy Report</p>
+      <h1 id="printTitle">Startup Strategy Report</h1>
+      <p id="printMeta" class="print-meta"></p>
+    </div>
+
+    <main class="main-grid">
+      <aside class="panel input-panel no-print">
+        <div class="panel-head">
+          <h2>Startup Brief</h2>
+          <p class="helper-text">
+            Enter your concept and let six agents build validation, market size, competition, business model, financials, and pitch strategy.
+          </p>
+        </div>
+
+        <form id="strategyForm">
+          <label for="startupIdea">Your Startup Idea</label>
+          <textarea
+            id="startupIdea"
+            name="startup_idea"
+            rows="5"
+            placeholder="Describe the problem, target users, product idea, and value you deliver..."
+            required
+          ></textarea>
+
+          <div class="form-actions">
+            <button id="analyzeBtn" class="btn btn-primary" type="submit">
+              Run 6-Agent Strategy
+            </button>
+            <button id="sampleIdeaBtn" class="btn btn-ghost" type="button">
+              Sample Idea
+            </button>
+          </div>
+        </form>
+
+        <div class="side-section">
+          <h3>Agent Pipeline</h3>
+          <ol id="pipelineSteps" class="pipeline-list">
+            <li data-step="idea_validation"><span class="step-num">01</span> Idea Validation</li>
+            <li data-step="market_research"><span class="step-num">02</span> Market Research</li>
+            <li data-step="competitor_analysis"><span class="step-num">03</span> Competitor Analysis</li>
+            <li data-step="business_model"><span class="step-num">04</span> Business Model</li>
+            <li data-step="financial_planning"><span class="step-num">05</span> Financial Planning</li>
+            <li data-step="investor_pitch"><span class="step-num">06</span> Investor Pitch</li>
+          </ol>
+        </div>
+
+        <div class="side-section">
+          <h3>Recent Session Runs</h3>
+          <ul id="historyList" class="history-list">
+            <li class="muted-item">No strategy runs yet in this session.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="panel output-panel">
+        <div class="output-header no-print">
+          <div>
+            <h2>Strategy Blueprint</h2>
+            <p id="runMeta" class="helper-text">Submit an idea to generate structured insights across all 6 agents.</p>
+          </div>
+          <div id="viewModeSwitch" class="view-switch hidden" role="group" aria-label="Report view mode">
+            <button id="tabViewBtn" class="switch-btn active" type="button">Tab View</button>
+            <button id="allViewBtn" class="switch-btn" type="button">All Sections</button>
+          </div>
+        </div>
+
+        <div id="errorBanner" class="error-banner hidden no-print"></div>
+        <div id="keysUsedBar" class="keys-bar hidden no-print"></div>
+
+        <div id="summaryStrip" class="summary-strip hidden"></div>
+        <div id="sectionTabs" class="section-tabs hidden no-print" role="tablist"></div>
+
+        <div id="emptyState" class="empty-state no-print">
+          <p class="empty-title">Ready to shape your startup strategy</p>
+          <p class="helper-text">
+            Enter a startup idea on the left or click <strong>Sample Idea</strong> to run all six agents.
+          </p>
+        </div>
+
+        <div id="reportContainer" class="report-sections hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

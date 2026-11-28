@@ -1,0 +1,20 @@
+# Environment & secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & build artifacts
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

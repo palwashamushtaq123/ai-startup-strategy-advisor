@@ -1,0 +1,15 @@
+# Creates your backend API routes (/api/analyze, health check, and automatic docs).
+fastapi 
+# Runs your FastAPI server locally during development.
+uvicorn 
+# Loads variables from .env into your environment locally.
+python-dotenv
+#  Validates input/output data and enforces structured outputs from the AI. 
+pydantic 
+# Connects your Python code to Groq models (openai/gpt-oss-20b) cleanly.
+langchain-core 
+# Connects your Python code to Groq models (openai/gpt-oss-20b) cleanly.
+langchain-groq 
+Orchestrates the 6 agents in sequence using shared state.
+langgraph  
+
