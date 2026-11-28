@@ -1,0 +1,7 @@
+[project]
+name = "ai-startup-strategy-advisor"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.vercel]
+entrypoint = "api/api.py:app"
