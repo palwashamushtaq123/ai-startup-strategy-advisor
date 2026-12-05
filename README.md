@@ -7,7 +7,7 @@
 
 An end-to-end **6-agent AI Startup Strategy Advisor** engineered with **Python**, **Streamlit**, **LangGraph**, **Groq (`openai/gpt-oss-20b`)**, and custom **HTML/CSS** templates (`templates/index.html` & `static/style.css`). Given a raw startup concept, the system orchestrates six specialized agents to produce a structured strategy blueprint—covering validation, market sizing, competitor positioning, business model, financial projections, and investor pitch—complete with per-agent LLM key attribution, session run history, and downloadable **Markdown (`.md`)** and **Print / PDF** strategy reports.
 
-> **Live Demo (Streamlit):** [https://ai-startup-strategy-advisor.streamlit.app](https://ai-startup-strategy-advisor.streamlit.app) *(replace with your exact Streamlit Cloud URL once deployed)*  
+> **Live Demo (Streamlit):** [https://ai-startup-strategy-advisor.streamlit.app](https://ai-startup-strategy-advisor-5gdvwunesw3bgccyjrxkna.streamlit.app/)   
 > **GitHub Repository:** [https://github.com/palwashamushtaq123/ai-startup-strategy-advisor](https://github.com/palwashamushtaq123/ai-startup-strategy-advisor)
 
 ---
