@@ -1,8 +1,5 @@
-# Creates backend API routes (/api/analyze, health check, and automatic docs)
-fastapi
-
-# Runs FastAPI server locally during development
-uvicorn
+# Builds the interactive Streamlit web app and UI layout
+streamlit
 
 # Loads variables from .env into environment locally
 python-dotenv
